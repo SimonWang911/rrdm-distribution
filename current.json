@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "videos": [
     {
-      "name": "RRDM Integration C.mp4",
-      "assetId": 812591314,
-      "downloadUrl": "https://github.com/SimonWang911/rrdm-distribution/releases/download/integration-media-1796041604479-ceb6ba/01-ecf3cdf8a2f64cca.mp4",
-      "bytes": 31478,
-      "sha256": "ecf3cdf8a2f64cca82aa0529e2f4cff6a11603bd13c8a69d72ad8a371acb4856"
+      "name": "mmexport1796079155681.mp4",
+      "assetId": 814807133,
+      "downloadUrl": "https://github.com/SimonWang911/rrdm-distribution/releases/download/integration-media-1796079193682-917b17/01-32f96f161865765d.mp4",
+      "bytes": 309532620,
+      "sha256": "32f96f161865765d1c82ee220de79add5e1770020db12d032b3f92631eff0fbf"
     }
   ]
 }
