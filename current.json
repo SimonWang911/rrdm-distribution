@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "videos": [
     {
-      "name": "b37c54dd505c431e80cdef40758e354a.mp4",
-      "assetId": 817029924,
-      "downloadUrl": "https://github.com/SimonWang911/rrdm-distribution/releases/download/integration-media-1796122747512-eeb7f0/01-8d032751b6712b60.mp4",
-      "bytes": 48381077,
-      "sha256": "8d032751b6712b60181870df19e48d1519ce02ed3f6d78bc98502af0d6b2b091"
+      "name": "mmexport1796079155681.mp4",
+      "assetId": 817040114,
+      "downloadUrl": "https://github.com/SimonWang911/rrdm-distribution/releases/download/integration-media-1796123124719-41ad03/01-32f96f161865765d.mp4",
+      "bytes": 309532620,
+      "sha256": "32f96f161865765d1c82ee220de79add5e1770020db12d032b3f92631eff0fbf"
     }
   ]
 }
