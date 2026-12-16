@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "videos": [
     {
       "name": "65420f71a3ce43e59f8d78b4632aa8b2.mp4",
-      "assetId": 845844955,
-      "downloadUrl": "https://github.com/SimonWang911/rrdm-distribution/releases/download/integration-media-1796652543195-f3c075/01-ccf80fb34b75a5db.mp4",
+      "assetId": 890794691,
+      "downloadUrl": "https://github.com/SimonWang911/rrdm-distribution/releases/download/integration-media-1797430493861-f7bd6b/01-ccf80fb34b75a5db.mp4",
       "bytes": 1455615,
       "sha256": "ccf80fb34b75a5db4813edf296ea38559cd1d881810fdfd74c13ab7a1e01ec83"
     }
